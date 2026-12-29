@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موضوعنا حول السيدا</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            font-family: Tahoma, Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            padding: 40px 20px;
+            animation: appear 1.2s ease;
+        }
+
+        .ribbon {
+            color: #e63946;
+            font-size: 65px;
+            margin-bottom: 25px;
+            animation: float 3s infinite ease-in-out;
+        }
+
+        .subtitle {
+            font-size: 23px;
+            color: #555;
+            margin-bottom: 18px;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 8vw, 75px);
+            color: #171717;
+            font-weight: 900;
+            line-height: 1.5;
+        }
+
+        h1 span {
+            color: #e63946;
+            display: inline-block;
+            text-shadow: 2px 3px 10px #e6394625;
+        }
+
+        .line {
+            width: 100px;
+            height: 5px;
+            background: #e63946;
+            border-radius: 20px;
+            margin: 30px auto;
+        }
+
+        .description {
+            color: #777;
+            font-size: 17px;
+            line-height: 2;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="ribbon">🎗️</div>
+
+        <p class="subtitle">مرحباً بكم في عرضنا التوعوي</p>
+
+        <h1>
+            موضوعنا حول
+            <br>
+            <span>السيدا</span>
+        </h1>
+
+        <div class="line"></div>
+
+        <p class="description">
+            معاً من أجل نشر الوعي والمعرفة
+            <br>
+            والوقاية من فيروس نقص المناعة البشرية
+        </p>
+
+    </div>
+
+</body>
+</html>
